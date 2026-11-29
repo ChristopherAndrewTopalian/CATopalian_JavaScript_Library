@@ -83,6 +83,16 @@
 - [findIndexByNameAOO.js](src/js/filter/array_of_objects/find/findIndexByNameAOO.js)
 - [findNameAOO.js](src/js/filter/array_of_objects/find/findNameAOO.js)
 
+## GAME
+
+
+### 2D
+
+- [checkCollisionRect2D.js](src/js/game/2d/checkCollisionRect2D.js)
+
+### 3D
+
+
 ## GEOMETRY
 
 
