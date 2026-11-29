@@ -93,6 +93,7 @@
 
 #### TEXTURES
 
+- [distance2D.js](src/js/geometry/distance2D.js)
 
 ### RECTANGLE
 
