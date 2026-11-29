@@ -93,6 +93,7 @@
 
 ### 3D
 
+- [checkCollisionSphere3D.js](src/js/game/3d/checkCollisionSphere3D.js)
 - [distance3D.js](src/js/game/3d/distance3D.js)
 
 ## GEOMETRY
