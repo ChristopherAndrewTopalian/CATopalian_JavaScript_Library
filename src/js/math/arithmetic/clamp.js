@@ -16,6 +16,10 @@ function clamp(whichValue, whichMin, whichMax)
 // Example:
 // console.log(clamp(150, 0, 100)); // Result: 100
 
+/*
+Locks any number inside a minimum and maximum boundary. Ideal for map zoom limits, volume controls, and keeping game characters inside the screen.
+*/
+
 //----//
 
 // Dedicated to God the Father  
