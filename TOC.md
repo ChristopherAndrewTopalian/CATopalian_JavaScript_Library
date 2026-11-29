@@ -90,6 +90,7 @@
 
 - [angleBetween2D.js](src/js/game/2d/angleBetween2D.js)
 - [checkCollisionRect2D.js](src/js/game/2d/checkCollisionRect2D.js)
+- [wrapAround2D.js](src/js/game/2d/wrapAround2D.js)
 
 ### 3D
 
