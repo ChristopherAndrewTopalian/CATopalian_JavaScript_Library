@@ -99,6 +99,15 @@
 - [distance3D.js](src/js/game/3d/distance3D.js)
 - [normalizeVector3D.js](src/js/game/3d/normalizeVector3D.js)
 
+### AI
+
+
+#### 2D
+
+- [isInSightRange.js](src/js/game/ai/2d/isInSightRange.js)
+- [patrolBetweenPoints.js](src/js/game/ai/2d/patrolBetweenPoints.js)
+- [pickWeightedActionAOO.js](src/js/game/ai/pickWeightedActionAOO.js)
+
 ## GEOMETRY
 
 
