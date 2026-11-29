@@ -93,6 +93,7 @@
 
 ### 3D
 
+- [distance3D.js](src/js/game/3d/distance3D.js)
 
 ## GEOMETRY
 
