@@ -8,7 +8,7 @@ let rootFolder = path.join(__dirname, '..');
 let targetFolder = path.join(rootFolder, 'src', 'js');
 let outputFile = path.join(rootFolder, 'TOC.md');
 
-let mdText = "# JavaScript Library — Table of Contents\n\n";
+let mdText = "# JavaScript Library - Table of Contents\n\n";
 
 function scanJS(currentPath, relativePath, depth)
 {

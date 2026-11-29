@@ -1,4 +1,4 @@
-# JavaScript Library — Table of Contents
+# JavaScript Library - Table of Contents
 
 
 ## ARRAY
@@ -80,6 +80,7 @@
 
 #### FIND
 
+- [findIndexByNameAOO.js](src/js/filter/array_of_objects/find/findIndexByNameAOO.js)
 - [findNameAOO.js](src/js/filter/array_of_objects/find/findNameAOO.js)
 
 ## GEOMETRY
