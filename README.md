@@ -3,6 +3,12 @@ A pure functional JavaScript Library that includes many useful functions.
 
 ---
 
+[TOC](TOC.md)
+
+[Code Book](CODE_BOOK.md)
+
+---
+
 * [Date](src/js/date/date.md)  
 
 * [Info](src/js/info/info.md)  
