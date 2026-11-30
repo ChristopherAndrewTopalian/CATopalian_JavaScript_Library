@@ -3806,6 +3806,49 @@ or chasing state—and comparing squared distances keeps it blazingly fast.
 
 ---
 
+##### moveAway2D.js
+
+```javascript
+// moveAway2D.js
+
+function moveAway2D(x1, y1, threatX, threatY, speed)
+{
+    let dx = x1 - threatX;
+    let dy = y1 - threatY;
+    let dist = Math.sqrt(dx * dx + dy * dy);
+
+    // If on the exact same spot, push right by default to avoid dividing by zero
+    if (dist === 0)
+    {
+        return { x: x1 + speed, y: y1 };
+    }
+
+    let newX = x1 + (dx / dist) * speed;
+    let newY = y1 + (dy / dist) * speed;
+
+    return { x: newX, y: newY };
+}
+
+// Example:
+// let escapePos = moveAway2D(50, 50, 40, 50, 5); // Result: { x: 55, y: 50 }
+
+/*
+Moves a 2D character one step directly away from a threat at a steady speed.
+Used for fleeing enemies, scared wildlife, or Pac-Man ghosts running away
+when the player grabs a power pellet.
+*/
+
+//----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
 ##### patrolBetweenPoints.js
 
 ```javascript
@@ -3837,6 +3880,48 @@ function patrolBetweenPoints(enemy, minX, maxX)
 Moves a game character back and forth between a left and right boundary,
 automatically flipping its direction whenever it hits an edge. This is the
 classic NES patrol pattern used for platformer enemies and security drones.
+*/
+
+//----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### 3D
+
+##### isInSightRange3D.js
+
+```javascript
+// isInSightRange3D.js
+
+function isInSightRange3D(enemyX, enemyY, enemyZ, playerX, playerY, playerZ, sightRadius)
+{
+    let dx = playerX - enemyX;
+    let dy = playerY - enemyY;
+    let dz = playerZ - enemyZ;
+    let distSquared = (dx * dx) + (dy * dy) + (dz * dz);
+
+    if (distSquared <= sightRadius * sightRadius)
+    {
+        return true;
+    }
+
+    return false;
+}
+
+// Example:
+// let spotted = isInSightRange3D(0, 0, 0, 10, 5, 10, 20); // Result: true
+
+/*
+Checks whether a player has entered an enemy's spherical detection range in
+3D space. By comparing squared distances instead of calling Math.sqrt(), it
+runs fast enough to check dozens of 3D ships or guards every frame.
 */
 
 //----//
@@ -3892,6 +3977,51 @@ function pickWeightedActionAOO(whichArray)
 Picks an action from an Array of Objects based on probability weights rather
 than equal odds. Classic SNES bosses use this so they favor common attacks
 while saving rare, powerful moves for dramatic moments.
+*/
+
+//----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### updateStateAOO.js
+
+```javascript
+// updateStateAOO.js
+
+function updateStateAOO(enemy, distanceToPlayer, sightRange, lowHealthThreshold)
+{
+    if (enemy.health <= lowHealthThreshold)
+    {
+        enemy.state = 'RETREAT';
+    }
+    else if (distanceToPlayer <= sightRange)
+    {
+        enemy.state = 'CHASE';
+    }
+    else
+    {
+        enemy.state = 'PATROL';
+    }
+
+    return enemy.state;
+}
+
+// Example:
+// let drone = { name: 'Scout', health: 20, state: 'PATROL' };
+// updateStateAOO(drone, 45, 100, 25); // Result: 'RETREAT'
+
+/*
+Updates a game character's current behavior state based on simple rules like
+health and distance. This Finite State Machine pattern is the backbone of
+classic game AI, letting enemies smoothly switch between patrolling, chasing,
+and retreating.
 */
 
 //----//

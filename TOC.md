@@ -105,8 +105,14 @@
 #### 2D
 
 - [isInSightRange.js](src/js/game/ai/2d/isInSightRange.js)
+- [moveAway2D.js](src/js/game/ai/2d/moveAway2D.js)
 - [patrolBetweenPoints.js](src/js/game/ai/2d/patrolBetweenPoints.js)
+
+#### 3D
+
+- [isInSightRange3D.js](src/js/game/ai/3d/isInSightRange3D.js)
 - [pickWeightedActionAOO.js](src/js/game/ai/pickWeightedActionAOO.js)
+- [updateStateAOO.js](src/js/game/ai/updateStateAOO.js)
 
 ## GEOMETRY
 
