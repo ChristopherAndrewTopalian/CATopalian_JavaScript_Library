@@ -139,6 +139,7 @@
 - [patrolBetweenPoints3D.js](src/js/game/ai/3d/patrolBetweenPoints3D.js)
 - [getHighestPriorityAOO.js](src/js/game/ai/getHighestPriorityAOO.js)
 - [pickWeightedActionAOO.js](src/js/game/ai/pickWeightedActionAOO.js)
+- [updateAttentionTimer.js](src/js/game/ai/updateAttentionTimer.js)
 - [updateStateAOO.js](src/js/game/ai/updateStateAOO.js)
 
 ## GEOMETRY
