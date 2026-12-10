@@ -4503,6 +4503,96 @@ runs fast enough to check dozens of 3D ships or guards every frame.
 
 ---
 
+##### moveAway3D.js
+
+```javascript
+// moveAway3D.js
+
+function moveAway3D(x, y, z, threatX, threatY, threatZ, speed)
+{
+    let dx = x - threatX;
+    let dy = y - threatY;
+    let dz = z - threatZ;
+    let dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+
+    if (dist === 0)
+    {
+        return { x: x + speed, y: y, z: z };
+    }
+
+    return {
+        x: x + (dx / dist) * speed,
+        y: y + (dy / dist) * speed,
+        z: z + (dz / dist) * speed
+    };
+}
+
+// Example:
+// console.log(moveAway3D(10, 0, 0, 0, 0, 0, 2)); // Result: { x: 12, y: 0, z: 0 }
+
+/*
+Description:
+Moves an AI entity at (x, y, z) directly away from a threat or target at (threatX, threatY, threatZ) by a given speed.
+If the entity is at the exact same position as the threat, it nudges along the X axis to avoid dividing by zero.
+Useful for fleeing NPCs, evasive drones, or keeping a safe buffer distance in 3D space.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+##### patrolBetweenPoints3D.js
+
+```javascript
+// patrolBetweenPoints3D.js
+
+function patrolBetweenPoints3D(entity, waypoints, speed, arrivalThreshold)
+{
+    let target = waypoints[entity.currentWaypoint];
+    let dx = target.x - entity.x;
+    let dy = target.y - entity.y;
+    let dz = target.z - entity.z;
+    let dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+
+    if (dist <= arrivalThreshold)
+    {
+        entity.currentWaypoint = (entity.currentWaypoint + 1) % waypoints.length;
+        return entity;
+    }
+
+    entity.x = entity.x + (dx / dist) * speed;
+    entity.y = entity.y + (dy / dist) * speed;
+    entity.z = entity.z + (dz / dist) * speed;
+
+    return entity;
+}
+
+// Example:
+// let guard = { x: 0, y: 0, z: 0, currentWaypoint: 0 };
+// let route = [{ x: 10, y: 0, z: 0 }, { x: 10, y: 10, z: 0 }];
+// console.log(patrolBetweenPoints3D(guard, route, 2, 1));
+
+/*
+Description:
+Moves a 3D AI entity along a looping Array of Objects (AOO) containing 3D waypoint coordinates.
+When the entity gets within arrivalThreshold of its current waypoint, it automatically advances to the next waypoint and loops back to 0 at the end.
+Useful for patrolling guards, delivery trucks, or hovering drones following a 3D flight path.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
 #### pickWeightedActionAOO.js
 
 ```javascript

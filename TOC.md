@@ -131,6 +131,8 @@
 #### 3D
 
 - [isInSightRange3D.js](src/js/game/ai/3d/isInSightRange3D.js)
+- [moveAway3D.js](src/js/game/ai/3d/moveAway3D.js)
+- [patrolBetweenPoints3D.js](src/js/game/ai/3d/patrolBetweenPoints3D.js)
 - [pickWeightedActionAOO.js](src/js/game/ai/pickWeightedActionAOO.js)
 - [updateStateAOO.js](src/js/game/ai/updateStateAOO.js)
 
