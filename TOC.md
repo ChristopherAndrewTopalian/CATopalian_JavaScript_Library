@@ -97,6 +97,7 @@
 - [checkCollisionRect2D.js](src/js/game/2d/checkCollisionRect2D.js)
 - [distance2D.js](src/js/game/2d/distance2D.js)
 - [distance2DSquared.js](src/js/game/2d/distance2DSquared.js)
+- [findNearestTarget2D.js](src/js/game/2d/findNearestTarget2D.js)
 - [lerp2D.js](src/js/game/2d/lerp2D.js)
 - [manhattanDistance2D.js](src/js/game/2d/manhattanDistance2D.js)
 - [midpoint2D.js](src/js/game/2d/midpoint2D.js)
@@ -133,6 +134,7 @@
 - [isInSightRange3D.js](src/js/game/ai/3d/isInSightRange3D.js)
 - [moveAway3D.js](src/js/game/ai/3d/moveAway3D.js)
 - [patrolBetweenPoints3D.js](src/js/game/ai/3d/patrolBetweenPoints3D.js)
+- [getHighestPriorityAOO.js](src/js/game/ai/getHighestPriorityAOO.js)
 - [pickWeightedActionAOO.js](src/js/game/ai/pickWeightedActionAOO.js)
 - [updateStateAOO.js](src/js/game/ai/updateStateAOO.js)
 
