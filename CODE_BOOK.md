@@ -3478,6 +3478,42 @@ This function searches any list of people (objects) for a specific name you prov
 
 ---
 
+### OBJECT_OF_OBJECTS
+
+#### filterObject.js
+
+```javascript
+// filterObject.js
+
+function filterObject(whichObj, whichKey, whichValue)
+{
+    let result = {};
+    let keys = Object.keys(whichObj);
+
+    for (let i = 0; i < keys.length; i++)
+    {
+        let k = keys[i];
+
+        if (whichObj[k][whichKey] === whichValue)
+        {
+            result[k] = whichObj[k];
+        }
+    }
+
+    return result;
+}
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
 ## GAME
 
 ### 2D
@@ -3516,6 +3552,38 @@ or the mouse cursor.
 
 ---
 
+#### checkCollisionCircle2D.js
+
+```javascript
+// checkCollisionCircle2D.js
+
+function checkCollisionCircle2D(x1, y1, r1, x2, y2, r2)
+{
+    let dx = x2 - x1;
+    let dy = y2 - y1;
+    let radiusSum = r1 + r2;
+    return (dx * dx + dy * dy) <= (radiusSum * radiusSum);
+}
+
+// Example:
+// console.log(checkCollisionCircle2D(0, 0, 5, 6, 0, 5)); // Result: true
+
+/*
+Description:
+Checks if two circles overlap in 2D space.
+Uses squared distance to avoid Math.sqrt() for faster collision checks in a game loop.
+Returns true if the circles touch or overlap, and false if they do not.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
 #### checkCollisionRect2D.js
 
 ```javascript
@@ -3544,6 +3612,94 @@ platforms, and bounding boxes.
 */
 
 //----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### distance2D.js
+
+```javascript
+// distance2D.js
+
+function distance2D(x1, y1, x2, y2)
+{
+    let dx = x2 - x1;
+    let dy = y2 - y1;
+    return Math.sqrt(dx * dx + dy * dy);
+}
+
+// Example:
+// console.log(distance2D(0, 0, 3, 4)); // Result: 5
+
+//----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### distance2DSquared.js
+
+```javascript
+// distance2DSquared.js
+
+function distance2DSquared(x1, y1, x2, y2)
+{
+    let dx = x2 - x1;
+    let dy = y2 - y1;
+    return dx * dx + dy * dy;
+}
+
+// Example:
+// console.log(distance2DSquared(0, 0, 3, 4)); // Result: 25
+
+//----//
+
+/*
+Skips Math.sqrt() completely. When you only need to check if two sprites are within a certain radius (comparing against radius * radius), this runs noticeably faster inside a 60 FPS game loop.
+*/
+
+//----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### manhattanDistance2D.js
+
+```javascript
+// manhattanDistance2D.js
+
+function manhattanDistance2D(x1, y1, x2, y2)
+{
+    let dx = Math.abs(x2 - x1);
+    let dy = Math.abs(y2 - y1);
+    return dx + dy;
+}
+
+// Example:
+// console.log(manhattanDistance2D(0, 0, 3, 4)); // Result: 7
+
+//----//
+
+/*
+Measures distance strictly along horizontal and vertical axes (no diagonals), useful for tile-based movement, warehouse aisles, or city-block navigation.
+*/
 
 // Dedicated to God the Father  
 // All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  

@@ -83,13 +83,21 @@
 - [findIndexByNameAOO.js](src/js/filter/array_of_objects/find/findIndexByNameAOO.js)
 - [findNameAOO.js](src/js/filter/array_of_objects/find/findNameAOO.js)
 
+### OBJECT_OF_OBJECTS
+
+- [filterObject.js](src/js/filter/object_of_objects/filterObject.js)
+
 ## GAME
 
 
 ### 2D
 
 - [angleBetween2D.js](src/js/game/2d/angleBetween2D.js)
+- [checkCollisionCircle2D.js](src/js/game/2d/checkCollisionCircle2D.js)
 - [checkCollisionRect2D.js](src/js/game/2d/checkCollisionRect2D.js)
+- [distance2D.js](src/js/game/2d/distance2D.js)
+- [distance2DSquared.js](src/js/game/2d/distance2DSquared.js)
+- [manhattanDistance2D.js](src/js/game/2d/manhattanDistance2D.js)
 - [moveToward2D.js](src/js/game/2d/moveToward2D.js)
 - [wrapAround2D.js](src/js/game/2d/wrapAround2D.js)
 
