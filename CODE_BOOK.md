@@ -3680,6 +3680,38 @@ Skips Math.sqrt() completely. When you only need to check if two sprites are wit
 
 ---
 
+#### lerp2D.js
+
+```javascript
+// lerp2D.js
+
+function lerp2D(x1, y1, x2, y2, t)
+{
+    return {
+        x: x1 + (x2 - x1) * t,
+        y: y1 + (y2 - y1) * t
+    };
+}
+
+// Example:
+// console.log(lerp2D(0, 0, 10, 20, 0.5)); // Result: { x: 5, y: 10 }
+
+/*
+Description:
+Linearly interpolates between two 2D points using a factor t (between 0 and 1).
+At t = 0 it returns the start point, at t = 1 it returns the end point, and at t = 0.5 it returns the halfway point.
+Useful for smooth camera gliding, easing sprites between positions, or animating UI elements.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
 #### manhattanDistance2D.js
 
 ```javascript
@@ -3699,6 +3731,38 @@ function manhattanDistance2D(x1, y1, x2, y2)
 
 /*
 Measures distance strictly along horizontal and vertical axes (no diagonals), useful for tile-based movement, warehouse aisles, or city-block navigation.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### midpoint2D.js
+
+```javascript
+// midpoint2D.js
+
+function midpoint2D(x1, y1, x2, y2)
+{
+    return {
+        x: (x1 + x2) / 2,
+        y: (y1 + y2) / 2
+    };
+}
+
+// Example:
+// console.log(midpoint2D(0, 0, 10, 20)); // Result: { x: 5, y: 10 }
+
+/*
+Description:
+Calculates the exact center point between two 2D coordinates.
+Useful for centering a camera between two characters, spawning objects halfway between two landmarks, or 2D geometry calculations.
+Returns an object containing the midpoint's x and y coordinates.
 */
 
 // Dedicated to God the Father  
@@ -3743,6 +3807,78 @@ smoothly guiding a starship toward a clicked waypoint.
 */
 
 //----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### pointInRect2D.js
+
+```javascript
+// pointInRect2D.js
+
+function pointInRect2D(px, py, rx, ry, rw, rh)
+{
+    return (
+        px >= rx &&
+        px <= rx + rw &&
+        py >= ry &&
+        py <= ry + rh
+    );
+}
+
+// Example:
+// console.log(pointInRect2D(15, 25, 10, 20, 50, 50)); // Result: true
+
+/*
+Description:
+Checks if a single 2D point (px, py) is inside a rectangle defined by its top-left corner (rx, ry), width (rw), and height (rh).
+Useful for mouse click detection on buttons, UI panels, or checking if a character entered a specific zone.
+Returns true if the point is inside or on the edge of the rectangle, otherwise false.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### rotatePoint2D.js
+
+```javascript
+// rotatePoint2D.js
+
+function rotatePoint2D(px, py, cx, cy, angleInRadians)
+{
+    let cos = Math.cos(angleInRadians);
+    let sin = Math.sin(angleInRadians);
+
+    let dx = px - cx;
+    let dy = py - cy;
+
+    return {
+        x: cx + (dx * cos - dy * sin),
+        y: cy + (dx * sin + dy * cos)
+    };
+}
+
+// Example:
+// console.log(rotatePoint2D(10, 0, 0, 0, Math.PI / 2)); // Result: { x: 0, y: 10 }
+
+/*
+Description:
+Rotates a 2D point (px, py) around a center pivot point (cx, cy) by a given angle in radians.
+Useful for orbiting objects, rotating turrets, or spinning coordinates around a character's center.
+Returns an object containing the new rotated x and y coordinates.
+*/
 
 // Dedicated to God the Father  
 // All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
@@ -3867,6 +4003,147 @@ a camera or player is to an object.
 */
 
 //----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### distance3DSquared.js
+
+```javascript
+// distance3DSquared.js
+
+function distance3DSquared(x1, y1, z1, x2, y2, z2)
+{
+    let dx = x2 - x1;
+    let dy = y2 - y1;
+    let dz = z2 - z1;
+    return dx * dx + dy * dy + dz * dz;
+}
+
+// Example:
+// console.log(distance3DSquared(0, 0, 0, 2, 3, 6)); // Result: 49
+
+/*
+Description:
+Calculates the squared Euclidean distance between two 3D points.
+Skips Math.sqrt() for much faster proximity checks and sorting inside a 3D game loop or simulation.
+Compare the result against (radius * radius) to check if an NPC, vehicle, or landmark is within range.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### lerp3D.js
+
+```javascript
+// lerp3D.js
+
+function lerp3D(x1, y1, z1, x2, y2, z2, t)
+{
+    return {
+        x: x1 + (x2 - x1) * t,
+        y: y1 + (y2 - y1) * t,
+        z: z1 + (z2 - z1) * t
+    };
+}
+
+// Example:
+// console.log(lerp3D(0, 0, 0, 10, 20, 30, 0.5)); // Result: { x: 5, y: 10, z: 15 }
+
+/*
+Description:
+Linearly interpolates between two 3D points using a factor t (between 0 and 1).
+Useful for smooth 3D camera pans, animating objects between waypoints, or tracing smooth flight paths in 3D worlds.
+Returns an object containing the interpolated x, y, and z coordinates.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### midpoint3D.js
+
+```javascript
+// midpoint3D.js
+
+function midpoint3D(x1, y1, z1, x2, y2, z2)
+{
+    return {
+        x: (x1 + x2) / 2,
+        y: (y1 + y2) / 2,
+        z: (z1 + z2) / 2
+    };
+}
+
+// Example:
+// console.log(midpoint3D(0, 0, 0, 10, 20, 30)); // Result: { x: 5, y: 10, z: 15 }
+
+/*
+Description:
+Calculates the exact center point between two 3D coordinates.
+Useful for centering a camera between two characters, spawning props halfway between two landmarks, or 3D geometry calculations.
+Returns an object containing the midpoint's x, y, and z coordinates.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### moveTowards3D.js
+
+```javascript
+// moveTowards3D.js
+
+function moveTowards3D(x1, y1, z1, x2, y2, z2, maxStep)
+{
+    let dx = x2 - x1;
+    let dy = y2 - y1;
+    let dz = z2 - z1;
+    let dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+
+    if (dist <= maxStep || dist === 0)
+    {
+        return { x: x2, y: y2, z: z2 };
+    }
+
+    return {
+        x: x1 + (dx / dist) * maxStep,
+        y: y1 + (dy / dist) * maxStep,
+        z: z1 + (dz / dist) * maxStep
+    };
+}
+
+// Example:
+// console.log(moveTowards3D(0, 0, 0, 0, 0, 10, 2)); // Result: { x: 0, y: 0, z: 2 }
+
+/*
+Description:
+Moves a 3D point (x1, y1, z1) toward a target point (x2, y2, z2) by a maximum distance of maxStep.
+If the target is closer than maxStep, it snaps directly to the target without overshooting.
+Useful for moving drones, NPCs, or projectiles along a 3D path at a constant speed.
+*/
 
 // Dedicated to God the Father  
 // All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  

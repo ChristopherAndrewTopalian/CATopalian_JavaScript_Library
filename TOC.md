@@ -97,14 +97,22 @@
 - [checkCollisionRect2D.js](src/js/game/2d/checkCollisionRect2D.js)
 - [distance2D.js](src/js/game/2d/distance2D.js)
 - [distance2DSquared.js](src/js/game/2d/distance2DSquared.js)
+- [lerp2D.js](src/js/game/2d/lerp2D.js)
 - [manhattanDistance2D.js](src/js/game/2d/manhattanDistance2D.js)
+- [midpoint2D.js](src/js/game/2d/midpoint2D.js)
 - [moveToward2D.js](src/js/game/2d/moveToward2D.js)
+- [pointInRect2D.js](src/js/game/2d/pointInRect2D.js)
+- [rotatePoint2D.js](src/js/game/2d/rotatePoint2D.js)
 - [wrapAround2D.js](src/js/game/2d/wrapAround2D.js)
 
 ### 3D
 
 - [checkCollisionSphere3D.js](src/js/game/3d/checkCollisionSphere3D.js)
 - [distance3D.js](src/js/game/3d/distance3D.js)
+- [distance3DSquared.js](src/js/game/3d/distance3DSquared.js)
+- [lerp3D.js](src/js/game/3d/lerp3D.js)
+- [midpoint3D.js](src/js/game/3d/midpoint3D.js)
+- [moveTowards3D.js](src/js/game/3d/moveTowards3D.js)
 - [normalizeVector3D.js](src/js/game/3d/normalizeVector3D.js)
 
 ### AI
