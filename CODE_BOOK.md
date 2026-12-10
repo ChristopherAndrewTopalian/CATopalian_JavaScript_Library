@@ -3939,6 +3939,43 @@ and Pac-Man effect that turns a flat screen into an endless loop.
 
 ### 3D
 
+#### checkCollisionBox3D.js
+
+```javascript
+// checkCollisionBox3D.js
+
+function checkCollisionBox3D(x1, y1, z1, w1, h1, d1, x2, y2, z2, w2, h2, d2)
+{
+    return (
+        x1 < x2 + w2 &&
+        x1 + w1 > x2 &&
+        y1 < y2 + h2 &&
+        y1 + h1 > y2 &&
+        z1 < z2 + d2 &&
+        z1 + d1 > z2
+    );
+}
+
+// Example:
+// console.log(checkCollisionBox3D(0, 0, 0, 10, 10, 10, 5, 5, 5, 10, 10, 10)); // Result: true
+
+/*
+Description:
+Checks if two 3D Axis-Aligned Bounding Boxes (AABB) overlap in 3D space.
+Each box is defined by its starting corner (x, y, z) and its dimensions: width (w), height (h), and depth (d).
+Useful for 3D trigger zones, building boundaries, warehouse shelf volumes, or vehicle hitbox checks.
+Returns true if the two boxes intersect, otherwise false.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
 #### checkCollisionSphere3D.js
 
 ```javascript
@@ -3970,6 +4007,39 @@ checking hundreds of projectiles, planets, or characters every frame.
 */
 
 //----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### crossProduct3D.js
+
+```javascript
+// crossProduct3D.js
+
+function crossProduct3D(ax, ay, az, bx, by, bz)
+{
+    return {
+        x: ay * bz - az * by,
+        y: az * bx - ax * bz,
+        z: ax * by - ay * bx
+    };
+}
+
+// Example:
+// console.log(crossProduct3D(1, 0, 0, 0, 1, 0)); // Result: { x: 0, y: 0, z: 1 }
+
+/*
+Description:
+Calculates the cross product of two 3D vectors (ax, ay, az) and (bx, by, bz).
+Returns a new vector that is perpendicular to both input vectors.
+Useful for finding surface normals, calculating a character's or helicopter's right/up orientation axes, and determining 3D rotation directions.
+*/
 
 // Dedicated to God the Father  
 // All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
@@ -4034,6 +4104,35 @@ Description:
 Calculates the squared Euclidean distance between two 3D points.
 Skips Math.sqrt() for much faster proximity checks and sorting inside a 3D game loop or simulation.
 Compare the result against (radius * radius) to check if an NPC, vehicle, or landmark is within range.
+*/
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### dotProduct3D.js
+
+```javascript
+// dotProduct3D.js
+
+function dotProduct3D(ax, ay, az, bx, by, bz)
+{
+    return ax * bx + ay * by + az * bz;
+}
+
+// Example:
+// console.log(dotProduct3D(1, 0, 0, 1, 0, 0)); // Result: 1
+
+/*
+Description:
+Calculates the dot product of two 3D vectors (ax, ay, az) and (bx, by, bz).
+Useful for checking if an NPC, camera, or helicopter is facing toward a target (positive = same direction, 0 = perpendicular, negative = opposite direction).
+When used with normalized vectors, the result is the cosine of the angle between them.
 */
 
 // Dedicated to God the Father  
@@ -4186,6 +4285,42 @@ about 41% faster than moving straight, this keeps 3D movement speed fair in ever
 */
 
 //----//
+
+// Dedicated to God the Father  
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  
+// https://github.com/ChristopherTopalian  
+// https://github.com/ChristopherAndrewTopalian  
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+---
+
+#### pointInBox3D.js
+
+```javascript
+// pointInBox3D.js
+
+function pointInBox3D(px, py, pz, bx, by, bz, bw, bh, bd)
+{
+    return (
+        px >= bx &&
+        px <= bx + bw &&
+        py >= by &&
+        py <= by + bh &&
+        pz >= bz &&
+        pz <= bz + bd
+    );
+}
+
+// Example:
+// console.log(pointInBox3D(5, 5, 5, 0, 0, 0, 10, 10, 10)); // Result: true
+
+/*
+Description:
+Checks if a single 3D point (px, py, pz) is inside a 3D box defined by its starting corner (bx, by, bz) and dimensions: width (bw), height (bh), and depth (bd).
+Useful for detecting when a player or NPC walks into a room, enters a warehouse loading bay, or flies through an aerial checkpoint.
+Returns true if the point is inside or on the edge of the box, otherwise false.
+*/
 
 // Dedicated to God the Father  
 // All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026  

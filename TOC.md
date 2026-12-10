@@ -107,13 +107,17 @@
 
 ### 3D
 
+- [checkCollisionBox3D.js](src/js/game/3d/checkCollisionBox3D.js)
 - [checkCollisionSphere3D.js](src/js/game/3d/checkCollisionSphere3D.js)
+- [crossProduct3D.js](src/js/game/3d/crossProduct3D.js)
 - [distance3D.js](src/js/game/3d/distance3D.js)
 - [distance3DSquared.js](src/js/game/3d/distance3DSquared.js)
+- [dotProduct3D.js](src/js/game/3d/dotProduct3D.js)
 - [lerp3D.js](src/js/game/3d/lerp3D.js)
 - [midpoint3D.js](src/js/game/3d/midpoint3D.js)
 - [moveTowards3D.js](src/js/game/3d/moveTowards3D.js)
 - [normalizeVector3D.js](src/js/game/3d/normalizeVector3D.js)
+- [pointInBox3D.js](src/js/game/3d/pointInBox3D.js)
 
 ### AI
 
