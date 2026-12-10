@@ -114,6 +114,7 @@
 - [distance3D.js](src/js/game/3d/distance3D.js)
 - [distance3DSquared.js](src/js/game/3d/distance3DSquared.js)
 - [dotProduct3D.js](src/js/game/3d/dotProduct3D.js)
+- [headingBetween3D.js](src/js/game/3d/headingBetween3D.js)
 - [lerp3D.js](src/js/game/3d/lerp3D.js)
 - [midpoint3D.js](src/js/game/3d/midpoint3D.js)
 - [moveTowards3D.js](src/js/game/3d/moveTowards3D.js)
