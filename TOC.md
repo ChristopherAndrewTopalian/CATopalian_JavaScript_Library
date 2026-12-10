@@ -131,6 +131,7 @@
 
 #### 3D
 
+- [areFacingEachOther3D.js](src/js/game/ai/3d/areFacingEachOther3D.js)
 - [findNearestTarget3D.js](src/js/game/ai/3d/findNearestTarget3D.js)
 - [isFacingTarget3D.js](src/js/game/ai/3d/isFacingTarget3D.js)
 - [isInSightRange3D.js](src/js/game/ai/3d/isInSightRange3D.js)
