@@ -131,6 +131,7 @@
 
 #### 3D
 
+- [findNearestTarget3D.js](src/js/game/ai/3d/findNearestTarget3D.js)
 - [isInSightRange3D.js](src/js/game/ai/3d/isInSightRange3D.js)
 - [moveAway3D.js](src/js/game/ai/3d/moveAway3D.js)
 - [patrolBetweenPoints3D.js](src/js/game/ai/3d/patrolBetweenPoints3D.js)
